@@ -1,6 +1,3 @@
-The **Kanban Project Management App** aims to help in project management of [Agile](https://github.com/Xilconic/Kanban_project_management/wiki/Terminology#agile) teams.
-Right now the application can be used determine when you may expect a [Roadmap](https://github.com/Xilconic/Kanban_project_management/wiki/Terminology#roadmap) of work to be finished, using the [Throughput](https://github.com/Xilconic/Kanban_project_management/wiki/Terminology#throughput) metrics of your team and the expected amount of work you've identified. Through the use of [Monte Carlo Simulations](https://github.com/Xilconic/Kanban_project_management/wiki/Terminology#monte-carlo-simulation) the app runs though various possible scenarios your team may work on the [Roadmap](https://github.com/Xilconic/Kanban_project_management/wiki/Terminology#roadmap) and determines how long each of those scenarios take to complete the whole [Roadmap](https://github.com/Xilconic/Kanban_project_management/wiki/Terminology#roadmap). You can use this information to gauge if you are on schedule or determine if the work is worth the effort of doing in the first place!
-
 # Getting started
 Eager to get started with the application? Great! Let me tell you how you can get started as quickly as possible.
 
