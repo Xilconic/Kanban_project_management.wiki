@@ -1,0 +1,10 @@
+# Throughput overview spreadsheet
+An example throughput overview speadsheet has been provided [here](https://docs.google.com/spreadsheets/d/1cgL5Eu7t64g6mK643dm9yj4axjEADveOl2jiRDXupbw/edit?usp=sharing).
+Feel free to make a copy of it and use it for your own purposes.
+The example illustrates how throughput metrics can be collected and used to gain insights into the team's performance. The overview can be used to trigger questions such as:
+* Are they any noticeable outliers? What drivers are leading to that situation? Is there anything we can learn from this?
+* What value-range does our team have? Is there a lot of variance or little? In case of a lot of variance: are there steps we can take to reduce it? (in case you want to use the metrics for forecasting purposes then a lower variance allows for tighter schedules with less risk) Is our variance small enough that we can simply do forecasting based on averages without negligible risk?
+* What is the average throughput of our team? Does this match expectancies within the team? Do people feel this number should be higher or lower than what's currently being measured?
+* What does the distribution of our throughput look like? Does it represent a normally distributed random variable? Or in other words, how safely can be model our throughput using a normal distribution? Do we have a positive skew (a long tail; the odds that we are 1 day early is less than the odds at being 1 day late than the average) or a negative skew (a short tail; the odds that we are 1 day early is higer than the odds at being 1 day late than average)?
+* Are there any noticable trends in the scatter plot? If so, can we explain the trend? And based on those explanations, are there steps we want to do to prevents getting worse or to further capitalize on it?
+* How often do we have days were no work items gets completed? Does it happen often? How do we feel about that? Are there blockers holding us back?
